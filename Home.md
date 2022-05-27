@@ -8,3 +8,6 @@
    2B. Or just download files here.
    [Updated_Brick_Wall.zip](https://github.com/Cakelover23/Adv-Game-Engines/files/8787973/Updated_Brick_Wall.zip)
 
+3. Initial Hallway design
+   3A. Look at <>Code page for Hallway design prototype.
+
